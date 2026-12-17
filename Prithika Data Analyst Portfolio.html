@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prithika C, Data Analyst Portfolio</title>
+<meta name="claude:search" content="A professional 3D portfolio website for Prithika C, a data analyst. Visitors see an illustration and small 3D project cubes, then skills, projects, experience, education and contact links.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0f1b2d;--deep:#14243b;--coral:#5b8def;--gold:#7cc4d8;--mint:#4fb3a5;--sky:#8aa4d6;--pink:#9b8fd0;--paper:#f7f9fc;--soft:#b9c5d8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--paper);font:400 17px/1.6 Figtree,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3,.num{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.05}
+h2{font-size:clamp(2rem,5vw,3.2rem);font-weight:800;margin-bottom:28px}
+a{color:inherit}a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1120px;margin:auto;padding:0 22px}
+section{padding:80px 0;scroll-margin-top:60px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+</style>
+
+</head>
+<body>
+<style>
+nav{position:sticky;top:0;z-index:9;background:rgba(29,18,89,.88);backdrop-filter:blur(10px)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;min-height:60px;gap:12px;flex-wrap:wrap}
+nav b{font:800 1.25rem 'Bricolage Grotesque',sans-serif}
+nav div{display:flex;gap:18px;font-weight:500}nav a{text-decoration:none}nav a:hover{color:var(--gold)}
+.hero{display:grid;grid-template-columns:1fr 1.05fr;gap:12px;align-items:center;min-height:calc(100vh - 60px);padding-top:20px;padding-bottom:30px}
+h1{font-size:clamp(3.4rem,7.6vw,6rem);font-weight:800;letter-spacing:-.03em;text-shadow:1px 1px 0 var(--coral),2px 2px 0 var(--coral),3px 3px 0 var(--coral),4px 4px 0 var(--coral),5px 5px 0 var(--pink),6px 6px 0 var(--pink),7px 7px 0 var(--pink),8px 8px 0 var(--pink)}
+.role{font:600 clamp(1.5rem,3vw,2.1rem)/1.2 'Bricolage Grotesque',sans-serif;color:var(--gold);margin:22px 0 14px}
+.hero p{max-width:30em;color:var(--soft)}
+.btns{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+.btn{text-decoration:none;font-weight:700;padding:12px 22px;border-radius:14px;color:var(--deep);background:var(--mint);box-shadow:0 6px 0 #14946c;transition:transform .12s,box-shadow .12s}
+.btn:active{transform:translateY(5px);box-shadow:0 1px 0 #14946c}
+.btn.b2{background:var(--sky);box-shadow:0 6px 0 #1b7fb0}.btn.b3{background:var(--pink);box-shadow:0 6px 0 #b02a70}
+#stage{position:relative;height:min(82vh,760px);min-height:460px;touch-action:pan-y;cursor:grab}
+#stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+@media(max-width:820px){.hero{grid-template-columns:1fr;min-height:0}#stage{height:500px}}
+</style>
+<nav><div class="wrap"><b>Prithika C</b><div><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#journey">Journey</a><a href="#contact">Contact</a></div></div></nav>
+<header class="wrap hero">
+  <div>
+    <div class="open"><i></i>Open to data analyst roles</div>
+    <div class="who"><div><h1>Prithika C</h1>
+    <div class="role">Data Analyst</div></div>
+</div>
+    <p>I turn raw data into clear dashboards and useful insights with Python, SQL, Power BI and Advanced Excel. Currently a Data Analytics Intern at BDreamz Global Solutions.</p>
+    <div class="btns"><a class="btn hire" href="#contact">Contact me</a><a class="btn" href="#projects">See my projects</a><a class="btn b2" href="https://github.com/prithikachelladurai/" target="_blank" rel="noopener">GitHub</a><a class="btn b3" href="https://www.linkedin.com/in/14-prithika/" target="_blank" rel="noopener">LinkedIn</a></div>
+  </div>
+  <div class="side"><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<radialGradient id="gd" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#8fe3ff"/><stop offset="1" stop-color="#7c6cf0"/></radialGradient>
+<radialGradient id="gs" cx=".38" cy=".35" r=".75"><stop offset="0" stop-color="#e0a585"/><stop offset="1" stop-color="#a96b4c"/></radialGradient>
+<linearGradient id="gt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd27a"/><stop offset="1" stop-color="#d9861a"/></linearGradient>
+<linearGradient id="gh" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b3352"/><stop offset=".55" stop-color="#0b0f1c"/></linearGradient>
+<linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#a9bbda"/></linearGradient>
+</defs></svg><div class="art" id="art" role="img" aria-label="3D illustration of a woman working on a laptop"><div class="tilt"><svg viewBox="0 0 220 220" aria-hidden="true" style="transform:translateZ(-55px);"><circle cx="110" cy="110" r="106" fill="url(#gd)" stroke="#a9b8ff" stroke-width="3"/></svg><svg viewBox="0 0 220 220" aria-hidden="true" style="transform:translateZ(-22px);"><path d="M67 98c-4-38 14-62 44-62s47 23 43 62c-2 22 3 37 9 47-14 7-28 5-36-2l-36 1c-9 7-22 8-34 1 9-13 12-27 10-47z" fill="url(#gh)"/></svg><svg viewBox="0 0 220 220" aria-hidden="true" style="transform:translateZ(0px);"><path d="M55 186c2-42 22-61 55-61s53 19 55 61z" fill="url(#gt)"/><path d="M100 108h20v22c-4 8-16 8-20 0z" fill="#a96b4c"/></svg><svg viewBox="0 0 220 220" aria-hidden="true" style="transform:translateZ(14px);filter:drop-shadow(0 4px 4px rgba(0,0,0,.35))"><ellipse cx="110" cy="87" rx="28" ry="33" fill="url(#gs)"/><path d="M81 85c0-27 13-40 31-40 17 0 29 13 29 38-18-3-31-11-37-23-4 11-12 20-23 25z" fill="url(#gh)"/></svg><svg viewBox="0 0 220 220" aria-hidden="true" style="transform:translateZ(22px);"><g fill="none" stroke="#24150f" stroke-width="2.2" stroke-linecap="round"><path d="M94 85q5-5 10 0M117 85q5-5 10 0M102 105q8 6 16 0"/></g></svg><svg viewBox="0 0 220 220" aria-hidden="true" style="transform:translateZ(52px);filter:drop-shadow(0 8px 8px rgba(0,0,0,.4))"><path d="M68 138h84l-6 48H74z" fill="url(#gl)" stroke="#8aa4d6" stroke-width="2" stroke-linejoin="round"/><circle cx="110" cy="161" r="7" fill="#2f66d0"/></svg><svg viewBox="0 0 220 220" aria-hidden="true" style="transform:translateZ(38px);"><path d="M38 186h144" stroke="#4d6599" stroke-width="7" stroke-linecap="round"/></svg><svg viewBox="0 0 220 220" aria-hidden="true" style="transform:translateZ(46px);"><path d="M38 186h144" stroke="#4d6599" stroke-width="7" stroke-linecap="round"/></svg><svg viewBox="0 0 220 220" aria-hidden="true" style="transform:translateZ(54px);"><path d="M38 186h144" stroke="#4d6599" stroke-width="7" stroke-linecap="round"/></svg><svg viewBox="0 0 220 220" aria-hidden="true" style="transform:translateZ(62px);"><path d="M38 186h144" stroke="#a9bbda" stroke-width="7" stroke-linecap="round"/></svg><svg viewBox="0 0 220 220" aria-hidden="true" style="transform:translateZ(85px);filter:drop-shadow(0 10px 8px rgba(0,0,0,.4))"><g class="chip"><rect x="156" y="40" width="50" height="42" rx="9" fill="url(#gl)"/><path d="M167 72V62M181 72V55M195 72V49" stroke="#128f80" stroke-width="8"/></g></svg></div></div></div>
+</header>
+
+<style>
+.hero{min-height:calc(100vh - 210px)!important}
+.hero .btns{gap:10px}.hero .btns .btn{padding:11px 15px}
+html body{background:radial-gradient(900px 600px at 78% 180px,#1d3c74 0,transparent 70%),radial-gradient(700px 500px at 0 0,#12383f 0,transparent 70%),var(--ink)}
+.open{display:inline-flex;align-items:center;gap:10px;border:1px solid #2f6b63;background:#10302f;color:#8ff0dc;border-radius:99px;padding:6px 16px;font-weight:700;font-size:.95rem;margin-bottom:18px}
+.open i{width:9px;height:9px;border-radius:50%;background:#3fe0b8;box-shadow:0 0 0 4px rgba(63,224,184,.25)}
+h1{background:linear-gradient(100deg,#fff 35%,#8cc2ff 70%,#62e0cc);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.08em}
+.btns .btn:first-child,.btns .btn.hire{background:#ffb547;border-color:#ffb547;color:#111d31}
+.btns .btn.hire~.btn:not(.b2):not(.b3){background:#2f66d0;border-color:#2f66d0;color:#fff}
+.stats{display:grid;grid-template-columns:1.2fr 1fr;gap:20px;padding-bottom:56px}
+.stat{background:linear-gradient(160deg,#1c3052,#142440);border:1px solid #2f4a75;border-radius:14px;padding:18px 20px;box-shadow:0 6px 0 #070e1c,0 20px 30px rgba(0,0,0,.3);transition:transform .2s}
+.stat:hover{transform:translateY(-6px)}
+.stat b{display:block;font:800 2.2rem/1.1 'Bricolage Grotesque',system-ui,sans-serif;color:var(--c,#8cc2ff)}
+.stat span{color:var(--soft);font-size:.95rem}
+a.stat{display:block;text-decoration:none;color:inherit}a.stat:hover{border-color:#8cc2ff}
+.stat ul{margin:10px 0 12px 18px}.stat em{font-style:normal;font-weight:700;color:#ffb547;text-decoration:underline}
+.card:nth-child(2){--a:#0f8f7e}.card:nth-child(3){--a:#b86e00}.card:nth-child(4){--a:#6a55c2}
+.card .num{color:var(--a,#2f66d0)}
+@media(max-width:760px){.stats{grid-template-columns:1fr;gap:16px}}
+</style>
+<style>
+.hero{min-height:calc(100vh - 330px)!important}
+.four{padding-bottom:64px;text-align:center}
+.four h2{font-size:clamp(1.4rem,3vw,1.9rem);margin-bottom:10px}
+.four ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.scene{position:relative;height:124px;display:grid;place-items:center;perspective:700px}
+.cube{width:62px;height:62px;position:relative;transform-style:preserve-3d;animation:sway 6s ease-in-out infinite;animation-delay:calc(var(--n)*-1.5s);transform:rotateX(-22deg) rotateY(-34deg)}
+.cube i{position:absolute;inset:0;display:grid;place-items:center;border:1px solid rgba(255,255,255,.35)}
+.cube .front{background:var(--f);transform:translateZ(31px)}
+.cube .side{background:var(--s);transform:rotateY(90deg) translateZ(31px)}
+.cube .top{background:var(--t);transform:rotateX(90deg) translateZ(31px)}
+.cube svg{width:34px;height:34px;fill:none;stroke:#fff;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.scene::after{content:'';position:absolute;bottom:6px;width:74px;height:12px;border-radius:50%;background:var(--t);filter:blur(10px);opacity:.55}
+.four li b{display:block;font:600 1rem/1.35 'Bricolage Grotesque',system-ui,sans-serif;border-top:3px solid var(--t);padding-top:12px}
+@keyframes sway{0%,100%{transform:translateY(0) rotateX(-22deg) rotateY(-42deg)}50%{transform:translateY(-12px) rotateX(-22deg) rotateY(-18deg)}}
+@media(max-width:760px){.four ul{grid-template-columns:1fr 1fr}.scene{height:112px}}
+</style>
+<div class="wrap four"><h2>4 projects completed</h2><ul><li style="--f:#2f66d0;--s:#1d4694;--t:#5b8def;--n:0"><div class="scene"><div class="cube"><i class="front"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7l8-4 8 4v10l-8 4-8-4z M4 7l8 4 8-4 M12 11v10"/></svg></i><i class="side"></i><i class="top"></i></div></div><b>Courier Tracking System</b></li><li style="--f:#128f80;--s:#0b6157;--t:#3fc2b0;--n:1"><div class="scene"><div class="cube"><i class="front"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 15h18l-3 5H6z M7 15V9h10v6 M12 9V4"/></svg></i><i class="side"></i><i class="top"></i></div></div><b>Marine Fleet Fuel Analysis</b></li><li style="--f:#c07a12;--s:#85540a;--t:#eaa53d;--n:2"><div class="scene"><div class="cube"><i class="front"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h11v10H2z M13 10h5l3 3v3h-8 M6 16a2 2 0 100 4 2 2 0 000-4z M17 16a2 2 0 100 4 2 2 0 000-4z"/></svg></i><i class="side"></i><i class="top"></i></div></div><b>Supply Chain Performance</b></li><li style="--f:#6a55c2;--s:#47368a;--t:#9b86ea;--n:3"><div class="scene"><div class="cube"><i class="front"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10l9-6 9 6z M5 10v8 M10 10v8 M14 10v8 M19 10v8 M3 20h18"/></svg></i><i class="side"></i><i class="top"></i></div></div><b>Loan Approval Prediction</b></li></ul></div>
+
+<style>
+#projects{display:none;background:var(--paper);color:var(--deep)}
+#projects.show{display:block}
+.phead{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+#closeP{font:700 1rem Figtree,system-ui,sans-serif;padding:9px 18px;border-radius:8px;border:1px solid #9aabc8;background:#fff;color:#0f1b2d;cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:34px;perspective:1200px}
+.card{--c:var(--coral);--d:#c23c2a;background:var(--c);border-radius:26px;padding:30px;box-shadow:10px 12px 0 var(--d);transform-style:preserve-3d;transition:transform .15s;display:flex;flex-direction:column}
+.card>*{transform:translateZ(24px)}
+.num{font-size:clamp(3.4rem,7vw,5rem);font-weight:800}
+.num small{font-size:1.2rem;margin-left:10px}
+.card h3{font-size:1.5rem;margin:12px 0 10px}
+.card ul{padding-left:18px;margin-bottom:16px}
+.tools{font-weight:700;margin-top:auto}
+.card a{align-self:flex-start;margin-top:14px;background:var(--deep);color:#fff;padding:9px 18px;border-radius:12px;text-decoration:none;font-weight:700}
+@media(max-width:760px){.grid{grid-template-columns:1fr}}
+</style>
+<section id="projects"><div class="wrap"><div class="phead"><h2>Projects</h2><button id="closeP" type="button">Close</button></div><div class="grid">
+<article class="card"><div class="num">12<small>database tables</small></div><h3>Courier Tracking System and Dashboard</h3><ul><li>Designed a relational database for bookings, customers, shipments and payments</li><li>Wrote SQL with joins, subqueries, CTEs and window functions</li><li>Built a Power BI dashboard with DAX measures, KPI cards and slicers</li></ul><div class="tools">MySQL, Power BI</div><a href="https://github.com/prithikachelladurai/courier-tracking-system-dashboard-using-powerbi" target="_blank" rel="noopener">View on GitHub</a></article>
+<article class="card" style="--c:var(--gold);--d:#bd8a00"><div class="num">1,000<small>voyage records</small></div><h3>Marine Fleet Fuel Consumption Analysis</h3><ul><li>Evaluated fuel use, operating costs and vessel efficiency</li><li>Used Pivot Tables, Pivot Charts, formulas and slicers</li><li>Built an interactive dashboard for fuel, cost and voyage trends</li></ul><div class="tools">Advanced Excel</div><a href="https://github.com/prithikachelladurai/Marine-Fuel-Consumption-dashboard" target="_blank" rel="noopener">View on GitHub</a></article>
+<article class="card" style="--c:var(--mint);--d:#149a70"><div class="num">6,000<small>shipment records</small></div><h3>Supply Chain and Delivery Performance Analysis</h3><ul><li>Identified delivery delays, cancellations and on-time trends</li><li>Cleaned, preprocessed and explored the data</li><li>Created visualisations that surface business insights</li></ul><div class="tools">Python, Pandas, NumPy</div><a href="https://github.com/prithikachelladurai/Supply-Chain-and-Delivery-Performance-Analytics-" target="_blank" rel="noopener">View on GitHub</a></article>
+<article class="card" style="--c:var(--sky);--d:#1a82b8"><div class="num">3<small>ML models</small></div><h3>Loan Approval Prediction</h3><ul><li>Cleaned and explored loan applicant data</li><li>Applied Logistic Regression, Decision Tree and Random Forest</li><li>Evaluated with accuracy, precision, recall, F1 and confusion matrix</li></ul><div class="tools">Python, Machine Learning</div><a href="https://github.com/prithikachelladurai/Loan-Approval-Prediction---ML" target="_blank" rel="noopener">View on GitHub</a></article>
+</div></div></section>
+
+<style>
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:40px}
+.sk h3{font-size:1.4rem;margin-bottom:16px;color:var(--c)}
+.sk ul{list-style:none;display:flex;flex-wrap:wrap;gap:12px}
+.sk li{background:var(--c);color:var(--deep);font-weight:700;padding:8px 15px;border-radius:10px;box-shadow:4px 5px 0 rgba(0,0,0,.45);transition:transform .15s}
+.sk li:hover{transform:translate(-2px,-5px) rotate(-3deg)}
+</style>
+<section id="skills"><div class="wrap"><h2>Skills</h2><div class="skills" id="sk"></div></div></section>
+
+<style>
+#journey{background:var(--deep)}
+.two{display:grid;grid-template-columns:1.1fr 1fr;gap:50px}
+.step{border-left:8px solid var(--c,var(--coral));padding:2px 0 2px 20px;margin-bottom:30px}
+.step h3{font-size:1.3rem;margin-bottom:6px}.step div{color:var(--gold);font-weight:700}
+.step p,.step ul{color:var(--soft)}.step ul{padding-left:18px;margin-top:8px}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+</style>
+<section id="journey"><div class="wrap two">
+<div><h2>Experience</h2>
+<div class="step"><h3>Data Analytics Intern, BDreamz Global Solutions</h3><div>July 2026 to present, Chennai</div><ul><li>Clean, transform and analyse business data with Python, SQL and Excel</li><li>Run data validation and quality checks</li><li>Write MySQL queries with joins, subqueries and aggregates</li><li>Create Power BI dashboards and KPI reports</li></ul></div>
+<h2 style="margin-top:50px">Certifications</h2>
+<div class="step" style="--c:var(--pink)"><ul style="margin:0"><li>SQL (Basic), HackerRank</li><li>Data Analyst Intern, Chennai Petroleum Corporation Limited (CPCL)</li><li>Data Science Workshop, Vortex'25, NIT Tiruchirappalli</li><li>Artificial Intelligence Program, Blink Foundation with Intel and DIYA Academy</li></ul></div></div>
+<div><h2>Education</h2>
+<div class="step" style="--c:var(--mint)"><h3>B.Tech, Information Technology</h3><p>Dhanalakshmi Srinivasan Engineering College (A), Perambalur</p><div>2022 to 2026, CGPA 8.02</div></div>
+<div class="step" style="--c:var(--sky)"><h3>HSC (Class XII)</h3><p>S.E.T. Vidhyadevi Matric Hr. Sec. School, Pattukkottai</p><div>2021 to 2022, 71.3%</div></div>
+<div class="step" style="--c:var(--gold)"><h3>SSLC (Class X)</h3><p>S.E.T. Vidhyadevi Matric Hr. Sec. School, Pattukkottai</p><div>2019 to 2020, 95.4%</div></div></div>
+</div></section>
+
+<style>
+#contact{background:var(--coral);color:var(--deep);text-align:center}
+#contact p{font-weight:500;margin-bottom:8px}
+.mail{font:800 clamp(1.1rem,4.4vw,2.6rem)/1.3 'Bricolage Grotesque',sans-serif;overflow-wrap:anywhere}
+#contact .btns{justify-content:center}#contact .btn{background:#fff;box-shadow:0 6px 0 var(--deep)}
+</style>
+<section id="contact"><div class="wrap"><h2>Let's work together</h2><p>I'm open to data analyst opportunities.</p>
+<a class="mail" href="mailto:prithikachelladurai@gmail.com">prithikachelladurai@gmail.com</a>
+<p style="margin-top:10px">+91 86107 27251, Chennai</p>
+<div class="btns"><a class="btn" href="https://www.linkedin.com/in/14-prithika/" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://github.com/prithikachelladurai/" target="_blank" rel="noopener">GitHub</a></div></div></section>
+
+<style>
+body{background:var(--ink)}
+h1{text-shadow:none;letter-spacing:-.02em}
+h2{font-size:clamp(1.7rem,3.6vw,2.4rem)}
+nav{background:rgba(15,27,45,.92);border-bottom:1px solid #24344f}
+.role{color:var(--gold)}
+.btn,.btn.b2,.btn.b3,#contact .btn{background:transparent;color:#fff;border:1px solid #5a6d8c;border-radius:8px;box-shadow:none}
+.btn:first-child,#contact .btn{background:#2f66d0;border-color:#2f66d0}
+.btn:hover{border-color:#fff}.btn:active{transform:none;box-shadow:none}
+#projects{color:var(--ink)}
+.card,.card[style]{--c:#fff!important;border:1px solid #dde4ef;border-top:4px solid #2f66d0;border-radius:12px;box-shadow:0 10px 30px rgba(15,27,45,.08)}
+.num{color:#2f66d0;font-size:clamp(2.6rem,5vw,3.4rem)}
+.card a{background:var(--ink);border-radius:8px}
+.sk li{background:var(--deep);color:#e8eef8;border:1px solid #2c3f60;font-weight:500;box-shadow:none;border-radius:8px}
+.sk li:hover{transform:translateY(-2px)}
+.sk h3{color:#fff;border-bottom:2px solid var(--c);padding-bottom:8px}
+.step{border-left-width:3px}.step div{color:var(--gold)}
+#contact{background:#0a1322;color:#fff}
+.mail{font-size:clamp(1.1rem,3.4vw,1.8rem)}
+</style>
+<style>
+header.hero{position:relative}
+.card,.card[style]{border-top:1px solid #dde4ef;box-shadow:1px 1px 0 #c3d0e6,2px 2px 0 #c3d0e6,3px 3px 0 #b7c6e0,4px 4px 0 #b7c6e0,5px 5px 0 #a9bbda,6px 6px 0 #a9bbda,7px 7px 0 #2f66d0,8px 8px 0 #2f66d0,22px 26px 40px rgba(15,27,45,.18)}
+.card,.card[style]{padding:22px;box-shadow:2px 2px 0 #b7c6e0,4px 4px 0 #2f66d0,12px 14px 26px rgba(15,27,45,.14)}
+.card .num{font-size:2.4rem}.card h3{font-size:1.25rem}.card{font-size:.95rem}
+.card>*{transform:translateZ(38px)}
+.sk li{box-shadow:0 4px 0 #070e1c}.sk li:hover{box-shadow:0 7px 0 #070e1c;transform:translateY(-3px)}
+</style>
+<style>
+.who{display:flex;align-items:center;gap:22px;margin-bottom:8px}
+.who h1{font-size:clamp(2.8rem,5.4vw,4.4rem);white-space:nowrap}
+.art{width:clamp(120px,15vw,180px);height:auto;flex:none;filter:drop-shadow(0 12px 16px rgba(0,0,0,.4))}
+.chip{animation:bob 4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-6px)}}
+@media(max-width:520px){.who{flex-direction:column-reverse;align-items:flex-start;gap:14px}.art{width:150px}}
+</style>
+<style>
+.hero{min-height:0!important;padding-top:56px;padding-bottom:56px}
+.side{display:flex;justify-content:center}
+.side .art{width:min(320px,100%)}
+@media(max-width:820px){.side{order:-1}.side .art{width:200px}}
+</style>
+<style>
+.side{perspective:900px}
+.side .art{aspect-ratio:1;filter:none;transform-style:preserve-3d;animation:turn3d 7s ease-in-out infinite}
+.tilt{position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .2s}
+.tilt svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+@keyframes turn3d{0%,100%{transform:rotateY(-24deg) rotateX(5deg)}50%{transform:rotateY(24deg) rotateX(-3deg)}}
+</style>
+<script>
+const S=[["Programming and analysis","--coral",["Python","Pandas","NumPy","Data Cleaning","Preprocessing","Data Wrangling","EDA","Statistics","Basic ML"]],
+["Databases","--sky",["SQL","MySQL","Joins","Subqueries","CTEs","Aggregate Functions","Window Functions"]],
+["Visualisation","--gold",["Power BI","DAX","Power Query","Matplotlib","Seaborn","Dashboards"]],
+["Spreadsheets","--mint",["Advanced Excel","Pivot Tables","VLOOKUP","XLOOKUP","INDEX-MATCH","Conditional Formatting"]],
+["Strengths","--pink",["Analytical Thinking","Problem Solving","Attention to Detail"]]];
+document.getElementById('sk').innerHTML=S.map(([t,c,l])=>`<div class="sk" style="--c:var(${c})"><h3>${t}</h3><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+if(!still&&matchMedia('(hover:hover)').matches)document.querySelectorAll('.card').forEach(c=>{
+ c.onpointermove=e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`rotateY(${x*10}deg) rotateX(${-y*10}deg)`};
+ c.onpointerleave=()=>c.style.transform=''});
+</script>
+
+<script>
+(()=>{
+const p=document.getElementById('projects');
+function openP(){p.classList.add('show');p.scrollIntoView()}
+document.querySelectorAll('a[href="#projects"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();openP()}));
+document.getElementById('closeP').onclick=()=>{p.classList.remove('show');document.querySelector('.four').scrollIntoView({block:'center'})};
+if(location.hash==='#projects')openP();
+})();
+</script>
+<script>
+(()=>{
+if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+const h=document.querySelector('header.hero'),t=document.querySelector('.tilt');
+h.addEventListener('pointermove',e=>{const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;t.style.transform=`rotateY(${x*24}deg) rotateX(${-y*18}deg)`});
+h.addEventListener('pointerleave',()=>t.style.transform='');
+})();
+</script>
+<style id="bright">
+:root{--coral:#2563eb;--gold:#0e7490;--mint:#0d9488;--sky:#7c3aed;--pink:#e8590c;--soft:#46556f}
+html body{background:radial-gradient(800px 520px at 82% 140px,#cfe4ff 0,transparent 70%),radial-gradient(700px 480px at 0 60px,#d5f7ee 0,transparent 70%),radial-gradient(600px 420px at 45% 620px,#f1e6ff 0,transparent 70%),#fbfdff;color:#14213d}
+nav{background:rgba(255,255,255,.9);border-bottom:1px solid #dbe6f6}
+h1{background-image:linear-gradient(100deg,#1d4ed8,#7c3aed 60%,#e8590c)}
+.role{color:#0d9488}
+.open{background:#e3faf3;border-color:#8fdcc7;color:#0b6e5f}
+.btn,.btn.b2,.btn.b3{color:#1d4ed8;background:#fff;border-color:#b9cdf5}
+.btns .btn:first-child,.btns .btn.hire{background:linear-gradient(100deg,#ff8a3d,#ffb547);border-color:transparent;color:#231303}
+.btns .btn.hire~.btn:not(.b2):not(.b3){background:#2563eb;border-color:#2563eb;color:#fff}
+.btn:hover{border-color:#2563eb}
+.four li:nth-child(n) b{color:#14213d}
+#projects{background:#eef4ff;color:#14213d}
+.sk h3{color:#14213d;border-bottom-width:3px}
+.sk li{background:color-mix(in srgb,var(--c) 11%,#fff);color:#14213d;border-color:color-mix(in srgb,var(--c) 45%,#fff);box-shadow:0 3px 0 color-mix(in srgb,var(--c) 35%,#fff)}
+.sk li:hover{box-shadow:0 6px 0 color-mix(in srgb,var(--c) 35%,#fff)}
+#journey{background:#fff}
+.step{background:#f7faff;border-radius:0 12px 12px 0;padding:14px 18px}
+#contact{background:linear-gradient(110deg,#1d4ed8,#6d28d9);color:#fff}
+#contact .btn,#contact .btns .btn:first-child{background:#fff;color:#1d4ed8;border-color:#fff}
+.side .art{--x:0}
+</style>
+</body>
+</html>
